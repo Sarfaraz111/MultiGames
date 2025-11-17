@@ -1,0 +1,5 @@
+{
+  "name": "Multi-Word Games Generator",
+  "description": "A collection of 6 playable word-game tools with a generator to export downloadable PDFs for each puzzle. Features include Word Scramble, Word Search, Mini-Crosswords, and more, all running client-side. Includes light/dark themes, local score tracking, and printable worksheets.",
+  "requestFramePermissions": []
+}
